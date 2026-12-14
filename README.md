@@ -14,6 +14,14 @@ brew tap blue1st/taps
 
 ## 公開ツール
 
+### [DeskShelf](https://github.com/blue1st/mac-desk-shelf)
+
+macOS のデスクトップ上に半透明のシェルフを配置して、ファイル・フォルダ・アプリを整理できるネイティブ常駐アプリケーション。
+
+```bash
+brew install --cask deskshelf
+```
+
 ### [GemmaSight](https://github.com/blue1st/gemma-sight)
 
 Gemma 4 と Transformers.js を活用した、リアルタイム AI 画面解説アプリケーション。
