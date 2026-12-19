@@ -14,6 +14,14 @@ brew tap blue1st/taps
 
 ## 公開ツール
 
+### [VibeKey Configurer](https://github.com/blue1st/VibeKey-Configurer)
+
+Ulanzi AU05 Vibe Key 向けの完全ローカル macOS 常駐設定アプリ＆AI Hooks（Antigravity / Claude Code / Codex）LED 連携ツール。
+
+```bash
+brew install --cask vibe-key-configurer
+```
+
 ### [DeskShelf](https://github.com/blue1st/mac-desk-shelf)
 
 macOS のデスクトップ上に半透明のシェルフを配置して、ファイル・フォルダ・アプリを整理できるネイティブ常駐アプリケーション。
