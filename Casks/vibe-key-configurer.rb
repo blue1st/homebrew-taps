@@ -1,8 +1,8 @@
 cask "vibe-key-configurer" do
-  version "0.1.0"
-  sha256 "2dffe51669a26aacfddfa339c75b18946d77fbc83217ac4ca4ad10a94fb81422"
+  version "0.1.1"
+  sha256 "49e6d29b9e5eef4b336c31ddc6bc0235310e891797321eacd93a3dcead672704"
 
-  url "https://github.com/blue1st/VibeKey-Configurer/releases/download/v#{version}/VibeKey.Configurer_0.1.0_universal.dmg"
+  url "https://github.com/blue1st/VibeKey-Configurer/releases/download/v#{version}/VibeKey.Configurer_0.1.1_universal.dmg"
   name "VibeKey Configurer"
   desc "Open-source local configurator, resident driver, and AI Hooks LED controller for Ulanzi AU05 Vibe Key"
   homepage "https://github.com/blue1st/VibeKey-Configurer"
