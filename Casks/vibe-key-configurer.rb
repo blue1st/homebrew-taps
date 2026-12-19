@@ -7,7 +7,7 @@ cask "vibe-key-configurer" do
   desc "Open-source local configurator, resident driver, and AI Hooks LED controller for Ulanzi AU05 Vibe Key"
   homepage "https://github.com/blue1st/VibeKey-Configurer"
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "VibeKey Configurer.app"
 
