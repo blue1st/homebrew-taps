@@ -1,8 +1,8 @@
 cask "kurosh" do
-  version "0.1.0"
-  sha256 "070f82cb84dbe07e5e7809b3fe6af7bf9db9461b55c126e9c19b0cfb0d253dfa"
+  version "0.1.1"
+  sha256 "a65d9ec11516690c7ade73b56a0fe24108b9a72f2083d5007bc9d9c0f07a6b0e"
 
-  url "https://github.com/blue1st/kurosh/releases/download/v#{version}/Kurosh_0.1.0_universal.dmg"
+  url "https://github.com/blue1st/kurosh/releases/download/v#{version}/Kurosh_0.1.1_universal.dmg"
   name "Kurosh"
   desc "Local-first, safety-guarded infrastructure maintenance workspace for SSH, Kubernetes, GCP, AWS, and Cloudflare"
   homepage "https://github.com/blue1st/kurosh"
