@@ -1,9 +1,9 @@
 cask "caffei-native" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.15"
-  sha256 arm:   "14344ec1e8d17fa4252df3b4c1e2977670439880a9cc8480eae8fcdab6ce8967",
-         intel: "09649aa63b4611ac7cd0593787323e29467e911685d8ecc72003d4fba56c5433"
+  version "0.1.16"
+  sha256 arm:   "e749583cc1963611fd32f5f228879960ace17f8bf37225d622a5dba980412114",
+         intel: "dc48f5e9bd01658beb21c15a23b3edd73bf79c8e8e33ffdb8fc10dd98c58efc1"
 
   url "https://github.com/blue1st/caffei-native/releases/download/v#{version}/Caffei.Native_#{version}_#{arch}.dmg"
   name "Caffei Native"
