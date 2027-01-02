@@ -1,6 +1,6 @@
 cask "deskshelf" do
-  version "0.1.1"
-  sha256 "89c56f072c5bcc70d667411b3d5e11e0106817a4158aaf109f474e36d9a995c6"
+  version "0.1.2"
+  sha256 "f1eb8fc7a58bcf344c3294f226c36cb15bd1a8dd58d03ce358f28bb2c607bb11"
 
   url "https://github.com/blue1st/mac-desk-shelf/releases/download/v#{version}/DeskShelf_#{version}_universal.dmg"
   name "DeskShelf"
